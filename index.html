@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Personal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: #F7F2E9;
+    color: #52677D;
+}
+
+/* HEADER */
+header {
+    background: #DCEAF5;
+    text-align: center;
+    padding: 65px 20px 55px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 0 0 45px 45px;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    color: #52799E;
+    margin: 10px 0;
+}
+
+header p {
+    color: #718BA5;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.decoration {
+    position: absolute;
+    font-size: 35px;
+    opacity: 0.65;
+}
+
+.star1 { top: 25px; left: 12%; }
+.star2 { bottom: 25px; right: 13%; }
+.star3 { top: 35px; right: 18%; }
+.star4 { bottom: 30px; left: 18%; }
+
+/* GENERAL SECTION */
+section {
+    background: #FFFDFA;
+    max-width: 760px;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(105, 130, 153, 0.08);
+    border: 1px solid #E8E5DE;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    text-align: center;
+    color: #6486A8;
+    font-size: 28px;
+    margin-top: 0;
+}
+
+.subtitle {
+    text-align: center;
+    color: #9A9C9C;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* PROFILE */
+.profile {
+    text-align: center;
+}
+
+.profile img {
+    width: 155px;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid #DCEAF5;
+    outline: 2px dashed #A8C4DC;
+    outline-offset: 5px;
+}
+
+.profile h2 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.profile p {
+    line-height: 1.9;
+    max-width: 550px;
+    margin: auto;
+}
+
+/* SKILL CARDS */
+.skill {
+    padding: 20px;
+    margin: 18px 0;
+    border-radius: 17px;
+    background: #F1F6FA;
+    border: 1px solid #E0EAF1;
+}
+
+.skill:nth-of-type(even) {
+    background: #FAF5EB;
+    border-color: #EFE6D7;
+}
+
+.skill h3 {
+    margin-top: 0;
+    color: #6386A6;
+}
+
+.skill p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.bar {
+    height: 9px;
+    background: #E1E7E9;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: #91B4D1;
+    border-radius: 20px;
+}
+
+/* PROJECT */
+.project {
+    padding: 23px;
+    margin: 20px 0;
+    border-radius: 18px;
+    background: #F0F6FA;
+    border: 1px solid #E0EAF1;
+    transition: 0.3s;
+}
+
+.project:nth-of-type(even) {
+    background: #FAF5EB;
+    border-color: #EFE6D7;
+}
+
+.project:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(100, 130, 155, 0.12);
+}
+
+.category {
+    color: #7998B5;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.project h3 {
+    color: #557B9D;
+}
+
+.project p {
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.project a {
+    display: inline-block;
+    background: #91B4D1;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.project a:hover {
+    background: #6486A8;
+}
+
+/* CONTACT */
+.contact {
+    background: #DCEAF5;
+    text-align: center;
+    border: none;
+}
+
+.contact h2 {
+    color: #52799E;
+}
+
+.contact p {
+    line-height: 1.8;
+}
+
+.contact a {
+    display: block;
+    padding: 15px;
+    margin: 13px 0;
+    background: #FFFDFA;
+    border-radius: 14px;
+    color: #6486A8;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    background: #AFC9DF;
+    color: white;
+}
+
+.contact small {
+    display: block;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+.copyright {
+    font-size: 12px;
+    color: #8A9EAE;
+    margin-top: 25px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #C8DCEB;
+    color: #587B99;
+    font-size: 13px;
+    border-radius: 30px 30px 0 0;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 34px;
+    }
+
+    section {
+        margin: 20px 13px;
+        padding: 24px 19px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .decoration {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <span class="decoration star1">✧</span>
+    <span class="decoration star2">✦</span>
+    <span class="decoration star3">☁</span>
+    <span class="decoration star4">✧</span>
+
+    <p>WELCOME TO MY LITTLE SPACE</p>
+    <h1>My Portfolio ♡</h1>
+    <p>STUDENT | FUTURE WEB DEVELOPER</p>
+</header>
+
+<!-- PROFILE -->
+<section class="profile">
+
+    <img src="sucii.jpg" alt="Foto profil">
+
+    <h2>SUCI RAHMAYANTI RANGKUTI</h2>
+
+    <p>
+        Halo! Saya Suci Rahmaymti Rangkuti, seorang pelajar yang
+        tertarik dengan dunia sains.
+        Saya sedang belajar HTML dan CSS untuk
+        membangun website yang menarik dan fungsional.
+    </p>
+
+    <p style="color:#91A9BC; margin-top:18px;">
+        ✧ Creative Mind • Curious Soul • Dream Big ✧
+    </p>
+
+</section>
+
+<!-- ACADEMIC SKILLS -->
+<section>
+
+    <h2>✿ Kemampuan Akademik</h2>
+
+    <p class="subtitle">
+        Mata pelajaran yang saya pelajari dan
+        kembangkan selama menempuh pendidikan di SMA.
+    </p>
+
+    <div class="skill">
+        <h3>📐 KIMIA</h3>
+        <p>
+            Mampu memahami konsep dasar kimia, 
+          mengenali unsur dan senyawa, serta
+          mempelajari berbagai reaksi kimia dalam
+          kehidupan sehari hari.
+        </p>
+        <div class="bar">
+            <div class="progress" style="width:80%"></div>
+        </div>
+        <p>Contoh penguasaan: 80%</p>
+    </div>
+
+    <div class="skill">
+        <h3>📚 BIOLOGI</h3>
+        <p>
+            Mampu memahami materi tentang makhluk 
+          hidup, sistem organ, sel, serta proses biologis
+          yang terjadi pada tubuh dan lingkungan.
+        </p>
+        <div class="bar">
+            <div class="progress" style="width:85%"></div>
+        </div>
+        <p>Contoh penguasaan: 85%</p>
+    </div>
+
+    <div class="skill">
+        <h3>🌎 BAHASA INGGRIS</h3>
+        <p>
+            Mampu memahami kosakata, membaca teks,
+            dan melakukan percakapan sederhana.
+        </p>
+        <div class="bar">
+            <div class="progress" style="width:70%"></div>
+        </div>
+        <p>Contoh penguasaan: 90%</p>
+    </div>
+
+    <div class="skill">
+        <h3>💻 BAHASA INDONESIA</h3>
+        <p>
+            Mampu memahami kosakata, membaca teks, 
+          dan melakukan percakapan sederhana.
+        </p>
+        <div class="bar">
+            <div class="progress" style="width:90%"></div>
+        </div>
+        <p>Contoh penguasaan: 90%</p>
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section>
+
+    <h2>♡ Proyek dan Karya Saya</h2>
+
+    <p class="subtitle">
+        Berikut beberapa proyek dan karya yang saya
+        kerjakan selama belajar di SMA.
+    </p>
+
+    <div class="project">
+        <p class="category">SENI BUDAYA</p>
+        <h3>Monolog,Teater,Tari</h3>
+        <p>
+            Dokumentasi hasil dari pertunjukan dipelajaran
+          senibudaya. 
+        </p>
+        <p>✧ Kemampuan: seni,pertunjukan.</p>
+        <a href="https://drive.google.com/drive/folders/1kAAimI1kyCTSRnL6QEgnllLz8fRaJScF">Lihat Proyek ↗</a>
+    </div>
+
+    <div class="project">
+        <p class="category">KIMIA</p>
+        <h3></h3>
+        <p>
+            Dokumentasi dari eksperimen sains day kimia,
+          flame test, molekul molekul 3D,polimer suberabsorben.
+          eksperimen ini membatu dalam memperluas pengetahuan
+          tentang masing masing maanfaat reaksi kimia dan bagaimana
+          mereka bekerja.
+        </p>
+        <p>✧ Kemampuan: memahami, mengidentifikasi.</p>
+        <a href="https://drive.google.com/drive/folders/1QRBVW1atzJRHmPjyaJTV7wrayol5LtMO">Lihat Karya ↗</a>
+    </div>
+
+    <div class="project">
+        <p class="category">BIOLOGI</p>
+        <h3></h3>
+        <p>
+            Meningkatkan kemampuan meneliti dan memahami
+          tentang pengurangan plastik, dan
+          Pengaruh Pencemaran Deterjen terhadap Kualitas Lingkungan Perairan serta manfaat ecoenzyme bagi lingkungan.
+        </p>
+        <p>✧ Kemampuan: pemahaman, ketepatan, analisis, empati.</p>
+        <a href="https://drive.google.com/drive/folders/18QAdoptrT6mzoVFZ1Q6cRPRVS3LV1f20">Lihat Proyek ↗</a>
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact">
+
+    <h2>Let's Connect! ☁</h2>
+
+    <p>
+        Terima kasih sudah mengunjungi portofolio saya.
+        Mari terhubung dan berbagi ide bersama!
+    </p>
+
+    <a href="https://wa.me/628777483488">
+        💬 WhatsApp
+        <small>Chat langsung dengan saya</small>
+    </a>
+
+    <a href="https://www.instagram.com//">
+        📸 Instagram
+        <small>Lihat aktivitas dan karya saya</small>
+    </a>
+
+    <a href="mailto:chanierhm@gmail.com">
+        ✉ Email
+        <small>Kirim pesan melalui email</small>
+    </a>
+
+    <p class="copyright">
+        © 2026 Suci Rahmayanti Rangkuti | Made with ♡
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    ✧ Thank you for visiting my portfolio ✧
+    <p>Made with HTML & CSS ♡</p>
+</footer>
+
+</body>
+</html>
